@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiSaathi Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Website with Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <nav>
+    <img src="images/logo.png" class="logo">
+    
+    <!-- Add this new div for the search bar -->
+    <div id="search-bar">
+    <input type="text" id="search-input" placeholder="Search for words...">
+    <button id="search-button">Search</button>
+    <div id="suggestions"></div>  <!-- New addition for suggestions dropdown -->
+</div>
+    <ul id="sidemenu">
+        
+    </ul>
+    
+</nav>
+            
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tutorials">Tutorials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>DIGITAL SAATHI</p>
+            <h1>Hi, I'm <span>DigiSaathi</span><br>Rich Harvest Public School</h1>
+        </div>
+    </div>
+</div>
+<!-- -----------about---------- -->
+<div id="about">
+    <div class="container">
+        <h1 class="sub-title">About Us</h1>
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/rich (1).png">
+            </div>
+            <div class="about-col-2">
+                
+                <p>Our website is a one-stop solution for every problem — from smartphone basics to accessing various websites and webpages for free. Created by The Richians, the local heroes, it embodies the spirit of Vocal for Local and supports the Atmanirbhar Bharat initiative by promoting self-reliance through digital empowerment.</p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Our Mission</p>
+                    <p class="tab-links" onclick="opentab('experience')">Status</p>
+                    <p class="tab-links" onclick="opentab('education')">Motto</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        Our mission is to empower individuals with easy access to knowledge and digital solutions, making technology simple and useful for everyone. We aim to bridge the digital gap by providing free, reliable, and user-friendly resources, covering everything from smartphone basics to useful websites and tools. As proud Richians, we strive to be local heroes, supporting the Vocal for Local movement and contributing to Atmanirbhar Bharat. Through innovation and community spirit, we work to build a self-reliant, digitally empowered society where everyone can grow and succeed.
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        Our project is currently in its development stage, steadily growing from an idea into a powerful digital platform. We have built a user-friendly website designed to be a one-stop solution for everything from smartphone basics to accessing useful websites and webpages for free.
+
+A major milestone in this stage is the integration of over 100 official and verified channels into our platform. These include government portals, authentic websites, and trusted digital tools, ensuring that users get reliable, safe, and accurate information. This strengthens our platform's credibility and value, making it a trusted digital space for everyone.
+
+Our current focus is on enhancing the interface, making it fully responsive across all devices, and updating content regularly to meet user needs. We are also working on adding new interactive features to make the experience more engaging and useful.
+
+Guided by the vision of Vocal for Local and Atmanirbhar Bharat, this initiative goes beyond just creating a website — it's about building a self-reliant, digitally empowered community. This development stage is a key step toward launching a complete, accessible, and impactful digital ecosystem for people across the nation.
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        “Empowering Every Individual Through Digital Knowledge — Local Innovation for a Self-Reliant Nation.”
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ---------services---------------- -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">Our Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h2>Digital Learning Hub</h2>
+                <p>Our Digital Learning Hub offers a wide collection of YouTube tutorial videos, covering everything from basic smartphone operations to advanced digital skills. These videos are easy to follow, well-structured, and completely free to access. Whether you're a beginner or looking to upgrade your knowledge, our curated content helps you learn step by step and grow confidently.</p>
+            </div>
+            <div>
+                <i class="fa-brands fa-google"></i>
+                <h2>Web Resources</h2>
+                <p>Our Web Resources section provides easy access to a wide range of official government, private, and free useful websites, all in one place. From education, health, and finance to jobs, transport, and daily utilities, weve carefully curated over 100 trusted portals. This ensures that users get reliable, authentic, and secure information without searching across multiple platforms.</p>
+            </div>
+            <div>
+                <i class="fa-regular fa-address-book"></i>
+                <h2>Community Support & Updates</h2>
+                <p>Our Community Support & Updates section keeps users informed and connected. We regularly share new tools, channels, and digital resources, ensuring the platform stays updated. Users can also give feedback, request tutorials, or share suggestions to make the site better. Through awareness campaigns, we promote Vocal for Local and Atmanirbhar Bharat, encouraging collective growth and digital empowerment.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ----------tutorials------------ -->
+<div id="tutorials">
+    <div class="container">
+        <h1 class="sub-title">TUTORIALS</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/smartphone.png">
+                <div class="layer">
+                    <h3>SMARTPHONE BASICS</h3>
+                    <p>Here you can find a youtube video link for usage of smartphone.</p>
+                    <a href="https://youtu.be/W4NeW_9FQd0?si=rzV9t7bSffM4Sx8T"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/online payment.png">
+                <div class="layer">
+                    <h3>Online Payments</h3>
+                    <p>Here you can find a youtube video link for usage of online payments.</p>
+                    <a href="https://youtu.be/eckHENT-16E?si=zfnrD_fdCocBDiiq"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/UPI.png">
+                <div class="layer">
+                    <h3>UPI</h3>
+                    <p>An online qr payment receiving generation platform.</p>
+                    <a href=" https://cadetaditya01-eng.github.io/A1/"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/online selling.png">
+                <div class="layer">
+                    <h3>Online Selling</h3>
+                    <p>Here you can find a youtube video link for usage of online Selling.</p>
+                    <a href="https://youtu.be/HgG26tTI0vw?si=xORWKv9KmvHy0-u3"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/indportal.png">
+                <div class="layer">
+                    <h3>Government Portal</h3>
+                    <p>An online national government portal.</p>
+                    <a href="https://share.google/9JE2AOpqpin2vUDUq"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/app.png">
+                <div class="layer">
+                    <h3>APP DEVELOPER</h3>
+                    <p>An online app developing tool.</p>
+                    <a href="https://appinventor.mit.edu/"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/jobapti.png">
+                <div class="layer">
+                    <h3>EMPLOYEMENT APTITUDE TEST.</h3>
+                    <p>Job related aptitude test.</p>
+                    <a href="https://share.google/cudXVMKJEMVs7ZDp9"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/maps.png">
+                <div class="layer">
+                    <h3>MAPS</h3>
+                    <p>World wide map surfer.</p>
+                    <a href="https://share.google/kObTkS2aCj9GDP7Rc"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/aadhaar.png">
+                <div class="layer">
+                    <h3>AADHAR CARD SURFER</h3>
+                    <p>Government portal U.I.D.A.I portal for downloading aadhar card document.</p>
+                    <a href="https://share.google/ikOwX6l7U28yPzrVv"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/digilocker.png">
+                <div class="layer">
+                    <h3>DIGILOCKER</h3>
+                    <p>Digital government service storing verified documents securely online, accessible anytime, reduces physical paperwork, enables easy sharing for citizens nationwide..</p>
+                    <a href="https://share.google/lV8GNWF6cgz46U4LM"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/whatsapp.png">
+                <div class="layer">
+                    <h3>WHATSAPP</h3>
+                    <p>Instant messaging app offering encrypted chats, voice and video calls, group features, multimedia sharing, widely used globally for communication.</p>
+                    <a href="https://share.google/jL9X5Sv3fMfV1EgK9"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/dmrc.png">
+                <div class="layer">
+                    <h3>D.M.R.C</h3>
+                    <p>Operates Delhi metro network delivering reliable urban transit, modern stations, safety protocols, punctual services, expanding connectivity improving commuter experience.</p>
+                    <a href="https://share.google/7yo29raN4Lvl5GI0x"><i class="fas fa-external-link-alt">TOP UP</i></a>
+                    <a href="https://share.google/FsUf1XlclmNKV9H1r"><i class="fas fa-external-link-alt">FARE</i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/tollfree.png">
+                <div class="layer">
+                    <h3>TOLL FREE NUMBERS</h3>
+                    <p>customer support line with free inbound calls, enhances accessibility, facilitates queries, complaints, business-customer communication and improves service satisfaction.</p>
+                    <a href="https://share.google/Xa1o34pQTPVvKzGYB"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/MCD (1).png">
+                <div class="layer">
+                    <h3>MCD BIRTH/DEATH CERTIFICATE</h3>
+                    <p>municipal portal to apply, download, verify birth certificates online, streamlines registration, legal identity documentation for residents.</p>
+                    <a href="https://share.google/cbpyPTHSsi1fvbxo9"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/PROPERTY (1).png">
+                <div class="layer">
+                    <h3>PROPERTY HOUSE TAX WEBSITE</h3>
+                    <p>municipal platform to calculate, pay taxes, access records, view assessments, receive receipts, simplify civic duties and compliance.</p>
+                    <a href="https://share.google/cY0wpgHR8qG5w4e5U"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/VOTER (1).png">
+                <div class="layer">
+                    <h3>VOTER ID CARD WEBSITE</h3>
+                    <p>election commission portal for voter registration, corrections, status tracking, polling information, promoting democratic participation and accessibility.</p>
+                    <a href="https://share.google/sZZj6hhAk0KPUUe3H"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/VIDEOEDIT.png">
+                <div class="layer">
+                    <h3>VIDEO EDITING APPS</h3>
+                    <p>tools for trimming, transitions, effects, color grading, audio mixing, templates; empower creators to produce polished videos quickly.</p>
+                    <a href="https://share.google/av9qQEJWCW7sRNSlJ"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/SOFTWARE (1).png">
+                <div class="layer">
+                    <h3>FREE SOFTWARE DOWNLOAD</h3>
+                    <p>access to gratis applications, open-source tools, installers; ensure safe sources to avoid malware and licensing issues always.</p>
+                    <a href="https://share.google/KxHN0NyWDzNA3Asxm"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/HOTELS (1).png">
+                <div class="layer">
+                    <h3>HOTELS BOOKING PAGE</h3>
+                    <p>comparison portal to view rooms, rates, reviews, secure reservations, cancellations, filters for dates and preferences and convenience.</p>
+                    <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwiiooOKjaOQAxVZNYMDHRhMPAAYACICCAEQAhoCc2Y&co=1&ase=2&gclid=CjwKCAjwxrLHBhA2EiwAu9EdM5BN-Rs_JxRUEhpIPKGUn9yFefOpf855MAuUX4P01w2EeZBaZBVSiRoCYIQQAvD_BwE&cid=CAASuwHkaBw5E-hOmk5IHvM3ne_hpN3FZ1SPtuwCOhdwwv3_DyGSma8E9RJqnRTYrvZLprgzXaL6bDwdtBDaPR8pJCmHxm7WoRCboFpXwAOq2Iej-jTzbKt4yzCXtPQjDNbxIk7do8ewHGBkxeI7aN3tocgIG0HvOIlEHGq_P11rIcuyGRieG6c1IuB738YT_EpJzKlmy_wB5a_2G_9TSYyj2mDhMeRvFDjijUHdueyg0l3oG6LeSmhR2b0PbffG&cce=2&category=acrcp_v1_32&sig=AOD64_3MX-_JsaxzyzTGM5ZI0OZ0tIki-w&q&nis=4&adurl&ved=2ahUKEwiJ0PyJjaOQAxXlWHADHQrVC6cQ0Qx6BAgbEAQ"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/OLX (1).png">
+                <div class="layer">
+                    <h3>OLX</h3>
+                    <p>classifieds marketplace connecting buyers and sellers locally for used goods, listings, bargaining, safe meetups, secondhand transactions and quick sales.</p>
+                    <a href="https://share.google/ZAuvbGUNGEKHGsjmz"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/CAR (1).png">
+                <div class="layer">
+                    <h3>CAR BUY</h3>
+                    <p>platforms listing new and used cars, financing options, comparisons, dealer contacts, inspections, price negotiation tools for informed purchases.</p>
+                    <a href="https://share.google/SakFPJ1zwZ59vy74w"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/BIKE (1).png">
+                <div class="layer">
+                    <h3>BIKE BUY</h3>
+                    <p> marketplaces for motorcycles and scooters, filters by model, mileage, price, sellers, financing, test-ride arrangements, ownership transfer assistance included.</p>
+                    <a href="https://share.google/ju8Z3CA1fseqOLJFS"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/PRICEHIS (1).png">
+                <div class="layer">
+                    <h3>ONLINE PRICE FINDER OF GOODS HISTORY ON AMAZON, FLIPKART,ETC</h3>
+                    <p>trackers record product price changes across Amazon, Flipkart, enabling deal alerts, historical comparisons, smart buying decisions regularly.</p>
+                    <a href="https://share.google/IYhG0JO5hGx8DsQus"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/CBSE (1).png">
+                <div class="layer">
+                    <h3>CBSE.GOV.IN</h3>
+                    <p>Central Board of Secondary Education's official site for circulars, exam schedules, results, notifications, curricula, student resources, academic governance information.</p>
+                    <a href="https://share.google/qggwu707zMvsZo7aZ"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            
+            
+
+
+        </div>
+        <a href="#" class="btn">Scroll Up</a>
+    </div>
+</div>
+<!-- ----------contact------------- -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Us</h1>
+                <p><i class="fas fa-paper-plane"></i>contact@example.com</p>
+                <p><i class="fas fa-phone-square-alt"></i> 0123456789</p>
+                <div class="social-icons">
+                    <a href="https://share.google/ZTxg90w4zm17cyxrV"><i class="fab fa-facebook"></i></a>
+                    <a href="http://www.youtube.com/@richharvestpublicschool6106"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://share.google/sXsaafI99q1hDwPVW"><i class="fab fa-instagram"></i></a>
+                    <a href="https://share.google/XdK2ogmy5QsVPtuJt"><i class="fa-solid fa-school"></i></a>
+                </div>
+                <a href="images/doc.pdf" download class="btn btn2">Current Data</a>
+            </div>
+            <div class="contact-right">
+                <form name='submit-to-google-sheet'>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © Aditya. Made wtih <i class="fa-solid fa-brain"></i>by<a>Aditya</a></p>
+    </div>
+</div>
+<script>
+    
+    function performSearch() {
+        const searchTerm = document.getElementById('search-input').value.trim().toLowerCase();
+        console.log('Searching for term:', searchTerm);  // Debug log
+        
+        if (searchTerm === '') {
+            alert('Please enter a search term!');
+            return;
+        }
+        
+        const elements = document.querySelectorAll('h1, h2, h3, p, .sub-title');
+        let firstMatch = null;
+        
+        elements.forEach(element => {
+            const text = element.innerHTML;
+            const lowerText = text.toLowerCase();
+            
+            console.log('Checking element:', element, 'Text:', lowerText);
+            
+            if (lowerText.includes(searchTerm)) {
+                console.log('Match found in element:', element);
+                const regex = new RegExp(searchTerm, 'gi');
+                const highlightedText = text.replace(regex, match => `<span class="highlight">${match}</span>`);
+                element.innerHTML = highlightedText;
+                
+                if (!firstMatch) {
+                    firstMatch = element;
+                }
+            } else {
+                element.innerHTML = text.replace(/<span class="highlight">.*?<\/span>/g, match => match.replace(/<span class="highlight">(.*?)<\/span>/, '$1'));
+            }
+        });
+        
+        if (firstMatch) {
+            firstMatch.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            console.log('Scrolling to first match:', firstMatch);
+        } else {
+            console.log('No matches found for:', searchTerm);
+            alert('No results found for "' + searchTerm + '"');
+        }
+    }
+
+    // Add event listeners
+    document.getElementById('search-button').addEventListener('click', performSearch);
+    document.getElementById('search-input').addEventListener('keypress', function(event) {
+        if (event.key === 'Enter') {  // Check for Enter key
+            performSearch();  // Run the search function
+        }
+    });
+</script>
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+
+<script>
+    var sidemeu = document.getElementById("sidemenu");
+    function openmenu(){
+        sidemeu.style.right = "0";
+    }
+    function closemenu(){
+        sidemeu.style.right = "-200px";
+    }
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyRdIs7uzMANB3Dy-t56a_LKw3hpYf5JHiSPbfBNO8ojcJim4MPl1q09vO8l4umgpV1nQ/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML= "Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>
